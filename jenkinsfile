@@ -7,11 +7,18 @@ pipeline {
                 echo 'This is Build Stage'
             }
         }
-            stage('Test') {
+            stage('Test-1') {
             steps {
-                echo 'This is test Stage'
+                echo 'This is test-1 Stage'
             }
         }
+            
+            stage('Test-2') {
+            steps {
+                echo 'This is test-2 Stage'
+            }
+        }
+
             stage('Deploy') {
             steps {
                 echo 'This is Deploy Stage'
